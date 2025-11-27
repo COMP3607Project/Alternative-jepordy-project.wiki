@@ -194,11 +194,6 @@ Control Structures,200,What is the output of: if (5 > 10) cout << 'Hi'; else cou
 - ❌ Empty option fields
 
 ---
-
-## Architecture & Design Patterns
-
-
-
 ## Game Flow
 
 ### Startup Sequence
