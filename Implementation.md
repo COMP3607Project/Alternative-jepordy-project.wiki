@@ -1,5 +1,3 @@
-# Jeopardy Game - Implementation Guide
-
 ## Table of Contents
 1. [System Overview](#system-overview)
 2. [Build & Run Instructions](#build--run-instructions)
@@ -10,10 +8,6 @@
 7. [Testing](#testing)
 
 ---
-
-## System Overview
-
-A multi-player Jeopardy-style trivia game built with Java 11 using Maven. The system demonstrates SOLID principles and multiple design patterns including Singleton, Observer, Strategy, Factory, State, and Command patterns.
 
 ### Key Features
 - **Multiple Data Format Support**: CSV, JSON, XML question files
