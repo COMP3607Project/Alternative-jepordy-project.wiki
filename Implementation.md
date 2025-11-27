@@ -2,10 +2,8 @@
 1. [System Overview](#system-overview)
 2. [Build & Run Instructions](#build--run-instructions)
 3. [File Format Specifications](#file-format-specifications)
-4. [Architecture & Design Patterns](#architecture--design-patterns)
-5. [Game Flow](#game-flow)
-6. [Output Files](#output-files)
-7. [Testing](#testing)
+4. [Game Flow](#game-flow)
+5. [Output Files](#output-files)
 
 ---
 
